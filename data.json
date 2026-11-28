@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-27T16:12:22.686Z",
+  "updatedAt": "2026-11-28T15:09:20.734Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 41,
+  "count": 39,
   "transfers": [
     {
       "id": "rss-https://www.theguardian.com/football/2026/sep/23/summer-football-trans",
@@ -432,28 +432,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/2026/aug/31/marseille-squad-manager-staying-monaco-season"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/30/emiliano-martinez-ast",
-      "kind": "rumor",
-      "player": "Emiliano Martínez finally gets his Villa exit with £7.5m move to Chelsea",
-      "date": "2026-08-30",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/30/emiliano-martinez-aston-villa-exit-move-chelsea"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/30/transfer-roundup-olli",
-      "kind": "rumor",
-      "player": "Transfer roundup: Ollie Watkins completes move to Al-Hilal from Aston Villa",
-      "date": "2026-08-30",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/30/transfer-roundup-ollie-watkins-al-hilal-aston-villa"
     }
   ]
 }
