@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T15:09:20.734Z",
+  "updatedAt": "2026-11-29T15:08:32.953Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 39,
+  "count": 33,
   "transfers": [
     {
       "id": "rss-https://www.theguardian.com/football/2026/sep/23/summer-football-trans",
@@ -366,72 +366,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/31/transfer-latest-nick-",
-      "kind": "rumor",
-      "player": "Transfer latest: Juventus in Woltemade loan talks, Everton agree £40m Balogun fee",
-      "date": "2026-08-31",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/31/transfer-latest-nick-woltemade-newcastle-juventus-everton-folarin-balogun"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/live/2026/aug/31/football-transfe",
-      "kind": "rumor",
-      "player": "Football transfer deadline day looms: Liverpool sign Barcola, Chelsea target Koné – as it happened",
-      "date": "2026-08-31",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/live/2026/aug/31/football-transfer-deadline-day-looms-latest-news-on-gakpo-sarr-and-more-live"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/31/football-transfer-rum",
-      "kind": "rumor",
-      "player": "Football transfer rumours: Liverpool to sign Estêvão? Christian Pulisic to Spurs?",
-      "date": "2026-08-31",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/31/football-transfer-rumours-liverpool-to-sign-estevao-christian-pulisic-to-spurs"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/31/manchester-city-spurs",
-      "kind": "rumor",
-      "player": "Manchester City gazump Spurs over Iliman Ndiaye and eye Enzo Fernández deal",
-      "date": "2026-08-31",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/31/manchester-city-spurs-iliman-ndiaye-enzo-fernandez-deal-richarlison-mudryk"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/31/liverpool-confirm-bra",
-      "kind": "rumor",
-      "player": "Liverpool sign Barcola in £123m deal and expect Gakpo to stay after City offer £80m",
-      "date": "2026-08-31",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/31/liverpool-confirm-bradley-barcola-signing-psg"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/aug/31/marseille-squad-manag",
-      "kind": "rumor",
-      "player": "Marseille’s squad is being gutted but their manager is staying – for now",
-      "date": "2026-08-31",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/aug/31/marseille-squad-manager-staying-monaco-season"
     }
   ]
 }
