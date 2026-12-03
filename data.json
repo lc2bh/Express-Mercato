@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T01:12:24.564Z",
+  "updatedAt": "2026-12-03T06:17:12.877Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 6,
+  "count": 5,
   "transfers": [
     {
       "id": "rss-https://www.theguardian.com/football/2026/sep/23/summer-football-trans",
@@ -58,17 +58,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/sep/04/a-window-tax-to-curb-",
-      "kind": "rumor",
-      "player": "A window tax to curb the Premier League’s big spenders | Brief letters",
-      "date": "2026-09-04",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/sep/04/a-window-tax-to-curb-the-premier-leagues-big-spenders"
     }
   ]
 }
