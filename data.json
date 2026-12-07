@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T15:18:28.524Z",
+  "updatedAt": "2026-12-07T18:29:06.085Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 5,
+  "count": 4,
   "transfers": [
     {
       "id": "rss-https://www.theguardian.com/football/2026/sep/23/summer-football-trans",
@@ -47,17 +47,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/2026/sep/11/chelsea-pedro-neto-new-contract-xabi-alonso"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-s",
-      "kind": "rumor",
-      "player": "MLS’s transfer window and the spending line that keeps going up",
-      "date": "2026-09-08",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending"
     }
   ]
 }
