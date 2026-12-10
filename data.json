@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-09T20:04:27.245Z",
+  "updatedAt": "2026-12-10T22:04:39.201Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
   "count": 4,
   "transfers": [
+    {
+      "id": "rss-https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgo",
+      "kind": "rumor",
+      "player": "Five forgotten Premier League players who should make a move in January",
+      "date": "2026-12-10",
+      "league": "",
+      "from": "",
+      "to": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window"
+    },
     {
       "id": "rss-https://www.theguardian.com/football/2026/sep/23/summer-football-trans",
       "kind": "rumor",
@@ -36,17 +47,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/2026/sep/12/all-change-for-maresca-the-data-behind-manchester-citys-rapid-player-turnover"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/sep/11/chelsea-pedro-neto-ne",
-      "kind": "rumor",
-      "player": "Chelsea hand Pedro Neto new deal in wake of his rejecting Manchester City",
-      "date": "2026-09-11",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/sep/11/chelsea-pedro-neto-new-contract-xabi-alonso"
     }
   ]
 }
