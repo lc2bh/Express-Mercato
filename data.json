@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T22:04:39.201Z",
+  "updatedAt": "2026-12-11T22:58:37.155Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 4,
+  "count": 3,
   "transfers": [
     {
       "id": "rss-https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgo",
@@ -36,17 +36,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/2026/sep/12/all-change-for-maresc",
-      "kind": "rumor",
-      "player": "All change for Maresca: the data behind Manchester City’s rapid player turnover",
-      "date": "2026-09-12",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/2026/sep/12/all-change-for-maresca-the-data-behind-manchester-citys-rapid-player-turnover"
     }
   ]
 }
