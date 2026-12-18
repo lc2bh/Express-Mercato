@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-17T12:27:51.667Z",
+  "updatedAt": "2026-12-18T12:06:31.165Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 3,
+  "count": 4,
   "transfers": [
+    {
+      "id": "rss-https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-bloc",
+      "kind": "rumor",
+      "player": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "date": "2026-12-17",
+      "league": "",
+      "from": "",
+      "to": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
+    },
     {
       "id": "rss-https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgo",
       "kind": "rumor",
