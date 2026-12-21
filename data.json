@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T11:43:41.340Z",
+  "updatedAt": "2026-12-21T14:14:52.334Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 4,
+  "count": 3,
   "transfers": [
     {
       "id": "rss-https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-bloc",
@@ -36,17 +36,6 @@
       "to": "",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals"
-    },
-    {
-      "id": "rss-https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens",
-      "kind": "rumor",
-      "player": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "date": "2026-09-22",
-      "league": "",
-      "from": "",
-      "to": "",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues"
     }
   ]
 }
