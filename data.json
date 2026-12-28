@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-27T12:45:57.416Z",
+  "updatedAt": "2026-12-28T15:38:29.678Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 4,
+  "count": 5,
   "transfers": [
+    {
+      "id": "rss-https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-t",
+      "kind": "rumor",
+      "player": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "date": "2026-12-28",
+      "league": "",
+      "from": "",
+      "to": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues"
+    },
     {
       "id": "rss-https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chel",
       "kind": "rumor",
