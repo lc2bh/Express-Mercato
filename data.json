@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-29T14:39:13.921Z",
+  "updatedAt": "2026-12-30T13:46:30.395Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 5,
+  "count": 6,
   "transfers": [
+    {
+      "id": "rss-https://www.theguardian.com/football/2026/dec/30/transfer-targets-janu",
+      "kind": "rumor",
+      "player": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "date": "2026-12-30",
+      "league": "",
+      "from": "",
+      "to": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe"
+    },
     {
       "id": "rss-https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-t",
       "kind": "rumor",
