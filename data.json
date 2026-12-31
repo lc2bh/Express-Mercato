@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-30T13:46:30.395Z",
+  "updatedAt": "2026-12-31T14:01:00.211Z",
   "lastTeamChecked": "100 clubs + RSS",
   "requestsRemaining": 99,
-  "count": 6,
+  "count": 7,
   "transfers": [
+    {
+      "id": "rss-https://www.theguardian.com/football/2026/dec/31/january-transfer-wind",
+      "kind": "rumor",
+      "player": "January transfer window 2027: what every Premier League club wants",
+      "date": "2026-12-31",
+      "league": "",
+      "from": "",
+      "to": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants"
+    },
     {
       "id": "rss-https://www.theguardian.com/football/2026/dec/30/transfer-targets-janu",
       "kind": "rumor",
